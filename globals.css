@@ -1,0 +1,65 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+body {
+	background: var(--color-bg-default);
+	color: var(--color-text-body);
+	font-family: var(--font-body);
+}
+
+/* Headings */
+h1 {
+	font-family: var(--font-heading);
+	font-size: clamp(60px, 4vw, 60px);
+	font-weight: 700;
+}
+
+h2 {
+	font-family: var(--font-heading);
+	font-size: clamp(30px, 3vw, 36px);
+	font-weight: 600;
+}
+
+h3 {
+	font-family: var(--font-heading);
+	font-size: clamp(22px, 2.5vw, 26px);
+	font-weight: 500;
+}
+
+/* Body text */
+body {
+	font-family: var(--font-body);
+	font-size: 16px;
+	font-weight: 400;
+}
+
+/* Small text */
+.text-sm {
+	font-family: var(--font-body);
+	font-size: 14px;
+	font-weight: 400;
+}
+
+/* Buttons */
+button,
+.btn {
+	font-family: var(--font-body);
+	font-size: 15px;
+	font-weight: 600;
+}
+
+/* Regions hero fade + translateY reveal */
+@keyframes hero-fade-up {
+	from {
+		opacity: 0;
+		transform: translateY(12px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.animate-hero-fade-up {
+	animation: hero-fade-up 0.4s ease forwards;
+}

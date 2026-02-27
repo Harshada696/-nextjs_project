@@ -1,0 +1,416 @@
+export type Craft = {
+	id: number;
+	title: string;
+	author?: string;
+	description: string;
+	fullDescription: string;
+	image: string;
+	region: 'North' | 'East' | 'West' | 'Central' | 'South';
+	category: string;
+	origin?: string;
+	heritage?: string;
+	popularity?: number;
+};
+
+export const craftsData: Craft[] = [
+	// ===== NORTH =====
+	{
+		id: 1,
+		title: 'Khurja Pottery',
+		author: 'UP Artisan',
+		description: 'Glazed ceramic art from Uttar Pradesh with vibrant colors and intricate designs.',
+		fullDescription:
+			'Khurja pottery is a traditional craft from Uttar Pradesh, known for its vibrant colors and intricate designs. The pottery is made using a unique glazing technique that gives it a distinctive shine and durability.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/indian-traditional-matki-decoration-photography-1-530x583.jpg',
+		region: 'North',
+		category: 'Pottery',
+		origin: 'Khurja, Uttar Pradesh',
+		heritage: '200+ Years',
+		popularity: 80,
+	},
+	{
+		id: 2,
+		title: 'Pashmina',
+		author: 'Artisan Bashir',
+		description: 'The finest cashmere wool from Kashmir, woven into exquisite shawls.',
+		fullDescription:
+			'Pashmina is the finest cashmere wool, obtained from Changthangi goats in the high-altitude plateaus of Kashmir. Each shawl takes months to weave by hand.',
+		image: 'https://t3.ftcdn.net/jpg/05/66/34/10/360_F_566341036_f2mCzWyHi9I4aMOSSiy1XUUhvEqdUKJ1.jpg',
+		region: 'North',
+		category: 'Textiles',
+		origin: 'Kashmir, India',
+		heritage: '500+ Years',
+		popularity: 95,
+	},
+	{
+		id: 3,
+		title: 'Banarasi Silk',
+		author: 'Varanasi Weaver',
+		description: 'Opulent silk sarees from Varanasi with intricate gold and silver zari work.',
+		fullDescription:
+			'Banarasi silk sarees are renowned for their intricate gold and silver zari work, luxurious silk, and rich, heavy fabric. Every saree takes weeks to create on a handloom.',
+		image: 'https://t3.ftcdn.net/jpg/05/66/34/10/360_F_566341036_f2mCzWyHi9I4aMOSSiy1XUUhvEqdUKJ1.jpg',
+		region: 'North',
+		category: 'Textiles',
+		origin: 'Varanasi, Uttar Pradesh',
+		heritage: '600+ Years',
+		popularity: 90,
+	},
+	{
+		id: 4,
+		title: 'Phulkari',
+		author: 'Punjab Artisan',
+		description: "Vibrant floral embroidery from Punjab — the art of 'flower work'.",
+		fullDescription:
+			"Phulkari, meaning 'flower work', is a traditional embroidery technique from Punjab. It uses bright, colorful silk threads to create floral and geometric patterns on cotton fabric.",
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'North',
+		category: 'Textiles',
+		origin: 'Punjab, India',
+		heritage: '300+ Years',
+		popularity: 75,
+	},
+	{
+		id: 5,
+		title: 'Lucknow Zardozi',
+		author: 'Lucknow Artisan',
+		description: 'Spectacular gold and silver thread embroidery from the City of Nawabs.',
+		fullDescription:
+			'Zardozi is a type of embroidery using gold and silver threads to create elaborate designs on fabric. Originally used to embellish royal garments and court accessories.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'North',
+		category: 'Textiles',
+		origin: 'Lucknow, Uttar Pradesh',
+		heritage: '400+ Years',
+		popularity: 85,
+	},
+	{
+		id: 6,
+		title: 'Kundan Jewellery',
+		author: 'Delhi Jeweller',
+		description: 'Royal gem-setting technique with gemstones set in pure gold foil.',
+		fullDescription:
+			'Kundan jewellery is a traditional form of gemstone jewellery involving a gem set with gold foil between the stones and their mount. Associated with Mughal royalty.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'North',
+		category: 'Jewellery',
+		origin: 'Delhi, India',
+		heritage: '500+ Years',
+		popularity: 88,
+	},
+	{
+		id: 7,
+		title: 'Kashmir Paper Mache',
+		author: 'Kashmiri Artisan',
+		description: 'Colorful lacquered paper art shaped into boxes, vases, and decorative objects.',
+		fullDescription:
+			'Kashmiri paper mache is a delicate craft involving layers of paper pulp shaped into boxes, vases, and other decorative objects, then painted with intricate floral designs.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'North',
+		category: 'Paper Crafts',
+		origin: 'Srinagar, Kashmir',
+		heritage: '400+ Years',
+		popularity: 70,
+	},
+	{
+		id: 8,
+		title: 'Brass Engraving',
+		author: 'Moradabad Artisan',
+		description: "Intricate metalwork from the 'Peetal Nagri' — Brass City of India.",
+		fullDescription:
+			"Known as the 'Peetal Nagri' or Brass City, Moradabad is famous for its intricate metalwork. The process involves casting, molding, and then painstaking engraving using fine chisels.",
+		image: 'https://cdn.prod.website-files.com/6967cb2562ae0106bf3840c3/696cf965dfcb368d2fb6ba3d_bronze.jpg',
+		region: 'North',
+		category: 'Metalwork',
+		origin: 'Moradabad, Uttar Pradesh',
+		heritage: '300+ Years',
+		popularity: 82,
+	},
+
+	// ===== SOUTH =====
+	{
+		id: 9,
+		title: 'Kanchipuram Silk',
+		author: 'Kanchipuram Weaver',
+		description: 'The queen of silks — pure mulberry silk with gold zari woven in South India.',
+		fullDescription:
+			'Kanchipuram silk sarees are handwoven from pure mulberry silk with gold or silver zari threads. Each saree is a masterpiece taking several weeks to create.',
+		image: 'https://houseofhind.com/cdn/shop/articles/S13560_4_1800x1800_48617b7d-9a8e-46e1-aa50-9699bbb04b24.jpg?v=1736272228',
+		region: 'South',
+		category: 'Textiles',
+		origin: 'Kanchipuram, Tamil Nadu',
+		heritage: '400+ Years',
+		popularity: 95,
+	},
+	{
+		id: 10,
+		title: 'Tanjore Painting',
+		author: 'Thanjavur Artist',
+		description: 'Classical South Indian gold leaf paintings with jewel-like rich colors.',
+		fullDescription:
+			'Tanjore painting is a classical South Indian painting style known for its gold foil work, rich colors, and semi-precious stone embellishments on wooden panels.',
+		image: 'https://vandsblog.wordpress.com/wp-content/uploads/2017/04/paithani_saree_weaving5.jpg',
+		region: 'South',
+		category: 'Paintings',
+		origin: 'Thanjavur, Tamil Nadu',
+		heritage: '400+ Years',
+		popularity: 85,
+	},
+	{
+		id: 11,
+		title: 'Bronze Casting',
+		author: 'Swamimalai Sculptor',
+		description: 'Ancient Chola dynasty lost-wax bronze casting technique for divine sculptures.',
+		fullDescription:
+			'South Indian bronze casting uses the lost-wax technique to create idols of deities. The Chola bronzes are considered among the greatest sculptures in the world.',
+		image: 'https://thumbs.dreamstime.com/b/hand-weaving-silk-handloom-sarees-saree-golden-details-woman-wear-festival-ceremony-weddings-expensive-famous-309266093.jpg',
+		region: 'South',
+		category: 'Metalwork',
+		origin: 'Swamimalai, Tamil Nadu',
+		heritage: '1000+ Years',
+		popularity: 90,
+	},
+	{
+		id: 12,
+		title: 'Sandalwood Carving',
+		author: 'Mysore Artisan',
+		description: 'Fragrant sandalwood sculptures carved with incredible intricate detailing.',
+		fullDescription:
+			'Karnataka is famous for its sandalwood carvings, known for their aroma and intricate detail. The craft has been patronized by the Mysore royal family for centuries.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'South',
+		category: 'Woodwork',
+		origin: 'Mysore, Karnataka',
+		heritage: '500+ Years',
+		popularity: 87,
+	},
+	{
+		id: 13,
+		title: 'Temple Jewellery',
+		author: 'Tamil Goldsmith',
+		description: 'South Indian traditional gold ornaments originally worn by temple dancers.',
+		fullDescription:
+			'Temple jewellery originated in South India, traditionally worn by temple dancers. Characterized by heavy gold work with rubies and emeralds in divine motifs.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'South',
+		category: 'Jewellery',
+		origin: 'Tamil Nadu, India',
+		heritage: '800+ Years',
+		popularity: 92,
+	},
+	{
+		id: 14,
+		title: 'Mysore Silk',
+		author: 'Karnataka Weaver',
+		description: 'Soft, elegant silk with minimalist design and rich natural colors.',
+		fullDescription:
+			'Mysore silk is renowned for its smooth texture, minimalist design, and rich colors. The silk is produced under the patronage of the Karnataka state silk industries.',
+		image: 'https://thumbs.dreamstime.com/b/colorful-indian-sarees-5284640.jpg',
+		region: 'South',
+		category: 'Textiles',
+		origin: 'Mysore, Karnataka',
+		heritage: '500+ Years',
+		popularity: 88,
+	},
+
+	// ===== WEST =====
+	{
+		id: 15,
+		title: 'Blue Pottery',
+		author: 'Jaipur Ceramist',
+		description: "Jaipur's iconic ceramics made from quartz stone powder, not clay.",
+		fullDescription:
+			'Jaipur Blue Pottery is unique as it is made from quartz stone powder instead of clay. The distinctive blue and white patterns reflect Mughal and Persian influence.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/indian-traditional-matki-decoration-photography-1-530x583.jpg',
+		region: 'West',
+		category: 'Pottery',
+		origin: 'Jaipur, Rajasthan',
+		heritage: '300+ Years',
+		popularity: 88,
+	},
+	{
+		id: 16,
+		title: 'Bandhani',
+		author: 'Gujarat Artisan',
+		description: 'Ancient tie-dye technique producing vibrant spotted patterns across Gujarat.',
+		fullDescription:
+			'Bandhani is an ancient tie-dye technique from Gujarat and Rajasthan. Tiny dots are tied with thread before dyeing, creating intricate patterns that have been worn for 5000 years.',
+		image: 'https://t3.ftcdn.net/jpg/05/66/34/10/360_F_566341036_f2mCzWyHi9I4aMOSSiy1XUUhvEqdUKJ1.jpg',
+		region: 'West',
+		category: 'Textiles',
+		origin: 'Gujarat & Rajasthan',
+		heritage: '5000+ Years',
+		popularity: 90,
+	},
+	{
+		id: 17,
+		title: 'Warli Painting',
+		author: 'Warli Tribe Artist',
+		description: "One of India's oldest tribal arts using geometric shapes to tell stories.",
+		fullDescription:
+			"Warli art is one of India's oldest tribal art forms, created by the Warli tribe of Maharashtra. White geometric shapes on a mud brown base depict daily life and nature.",
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'West',
+		category: 'Paintings',
+		origin: 'Thane, Maharashtra',
+		heritage: '3000+ Years',
+		popularity: 85,
+	},
+	{
+		id: 18,
+		title: 'Meenakari',
+		author: 'Jaipur Jeweller',
+		description: 'Art of coloring metal surfaces by fusing brilliant translucent enamel colors.',
+		fullDescription:
+			'Meenakari is the art of coloring the surface of metals by fusing brilliant colors. Brought to India by Mughal emperors, it flourishes in Jaipur and Lucknow.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'West',
+		category: 'Jewellery',
+		origin: 'Jaipur, Rajasthan',
+		heritage: '400+ Years',
+		popularity: 83,
+	},
+	{
+		id: 19,
+		title: 'Kolhapuri Chappal',
+		author: 'Maharashtra Cobbler',
+		description: 'Handcrafted leather footwear from Kolhapur, worn for centuries across India.',
+		fullDescription:
+			'Kolhapuri chappals are traditional handcrafted leather slippers from Maharashtra. Made using vegetable-tanned leather and entirely hand-stitched without any machines.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'West',
+		category: 'Leather',
+		origin: 'Kolhapur, Maharashtra',
+		heritage: '300+ Years',
+		popularity: 78,
+	},
+	{
+		id: 20,
+		title: 'Kathputli',
+		author: 'Rajasthani Puppeteer',
+		description: 'Traditional Rajasthani string puppets used to tell vibrant folk stories.',
+		fullDescription:
+			'Kathputli are traditional string puppets from Rajasthan, used to tell stories of folklore and heroism. Made from mango wood and dressed in colorful Rajasthani attire.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'West',
+		category: 'Woodwork',
+		origin: 'Rajasthan, India',
+		heritage: '1000+ Years',
+		popularity: 80,
+	},
+
+	// ===== EAST =====
+	{
+		id: 21,
+		title: 'Terracotta',
+		author: 'Bankura Artisan',
+		description: 'Ancient red clay art of Bengal used in temple friezes and figurines.',
+		fullDescription:
+			'Bengal terracotta is famous for its intricate plaques used in temples. The iconic Bankura horse is a symbol of West Bengal and exemplifies this craft.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/indian-traditional-matki-decoration-photography-1-530x583.jpg',
+		region: 'East',
+		category: 'Pottery',
+		origin: 'Bankura, West Bengal',
+		heritage: '800+ Years',
+		popularity: 82,
+	},
+	{
+		id: 22,
+		title: 'Madhubani Painting',
+		author: 'Bihar Folk Artist',
+		description: 'Vibrant folk painting from Bihar using natural dyes and geometric patterns.',
+		fullDescription:
+			'Madhubani painting originated in the Mithila region of Bihar. Women paint these on walls and paper using natural dyes, depicting mythology, nature, and rituals.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'East',
+		category: 'Paintings',
+		origin: 'Mithila, Bihar',
+		heritage: '2500+ Years',
+		popularity: 90,
+	},
+	{
+		id: 23,
+		title: 'Pattachitra',
+		author: 'Odisha Scroll Painter',
+		description: 'Traditional cloth-based scroll paintings from Odisha depicting mythological tales.',
+		fullDescription:
+			'Pattachitra is a traditional cloth-based scroll painting from Odisha. The style is characterized by bold lines, vivid colors, and depictions of Lord Jagannath.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'East',
+		category: 'Paintings',
+		origin: 'Puri, Odisha',
+		heritage: '500+ Years',
+		popularity: 85,
+	},
+	{
+		id: 24,
+		title: 'Dokra Metal Craft',
+		author: 'Tribal Metal Caster',
+		description: "Tribal lost-wax bronze casting — one of India's most ancient metalwork traditions.",
+		fullDescription:
+			'Dokra is a non-ferrous metal casting technique practiced by tribal communities in West Bengal and Odisha. Figures are cast using beeswax and clay in an ages-old technique.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'East',
+		category: 'Metalwork',
+		origin: 'West Bengal & Odisha',
+		heritage: '4000+ Years',
+		popularity: 78,
+	},
+	{
+		id: 25,
+		title: 'Baluchari Silk',
+		author: 'Bishnupur Weaver',
+		description: 'Mythological narrative sarees from West Bengal with elaborate woven scenes.',
+		fullDescription:
+			'Baluchari sarees from West Bengal are known for their elaborate pallus depicting scenes from mythology, particularly the Mahabharata and Ramayana.',
+		image: 'https://t3.ftcdn.net/jpg/05/66/34/10/360_F_566341036_f2mCzWyHi9I4aMOSSiy1XUUhvEqdUKJ1.jpg',
+		region: 'East',
+		category: 'Textiles',
+		origin: 'Bishnupur, West Bengal',
+		heritage: '300+ Years',
+		popularity: 83,
+	},
+
+	// ===== CENTRAL =====
+	{
+		id: 26,
+		title: 'Gond Art',
+		author: 'Tribal Artist',
+		description: "Central India's vibrant tribal storytelling using mesmerizing dots and dashes.",
+		fullDescription:
+			'Gond art is a tribal art form from Madhya Pradesh featuring intricate patterns of dots and lines to create animals, trees, and scenes from tribal mythology.',
+		image: 'https://curriculture.in/wp-content/uploads/2024/01/beautiful-mandala-painted-isolated-gray-530x583.jpg',
+		region: 'Central',
+		category: 'Paintings',
+		origin: 'Madhya Pradesh, India',
+		heritage: '1400+ Years',
+		popularity: 88,
+	},
+	{
+		id: 27,
+		title: 'Chanderi Fabric',
+		author: 'MP Weaver',
+		description: 'Sheer, lightweight silk fabric from Madhya Pradesh known for its delicate texture.',
+		fullDescription:
+			'Chanderi fabric is a fine textile from Madhya Pradesh, known for its lightweight texture, transparency, and sheen. It blends silk and cotton with traditional motifs.',
+		image: 'https://t3.ftcdn.net/jpg/05/66/34/10/360_F_566341036_f2mCzWyHi9I4aMOSSiy1XUUhvEqdUKJ1.jpg',
+		region: 'Central',
+		category: 'Textiles',
+		origin: 'Chanderi, Madhya Pradesh',
+		heritage: '700+ Years',
+		popularity: 82,
+	},
+];
+
+export const CATEGORY_BACKGROUNDS: Record<string, string> = {
+	Pottery:        '/category-bg/pottery.jpg',
+	Textiles:       '/category-bg/textiles.jpg',
+	Paintings:      '/category-bg/paintings.jpg',
+	Metalwork:      '/category-bg/metalwork.jpg',
+	Woodwork:       '/category-bg/woodwork.jpg',
+	Basketry:       '/category-bg/basketry.jpg',
+	Leather:        '/category-bg/leather.jpg',
+	Jewellery:      '/category-bg/jewellery.jpg',
+'Paper Crafts': '/category-bg/paper-crafts.jpg',
+	Glass:          '/category-bg/glass.jpg',
+};
